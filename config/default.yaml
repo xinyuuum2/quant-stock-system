@@ -1,0 +1,24 @@
+data:
+  price_file: data/sample/prices.csv
+  fundamentals_file: data/sample/fundamentals.csv
+  benchmark_file:
+
+universe:
+  min_price: 5.0
+  min_avg_turnover: 1000000
+  exclude_st: false
+
+strategy:
+  rebalance_frequency: M
+  top_n: 5
+  weighting: equal
+  factors:
+    momentum_20d: 0.35
+    momentum_60d: 0.25
+    earnings_yield: 0.20
+    roe: 0.10
+    low_volatility: 0.10
+
+backtest:
+  initial_capital: 1000000
+  transaction_cost_bps: 10

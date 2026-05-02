@@ -1,0 +1,13 @@
+__pycache__/
+.pycache_local/
+*.pyc
+
+.venv/
+venv/
+
+outputs/
+data/akshare/
+data/akshare_batch2/
+data/akshare_merged/
+
+.DS_Store
